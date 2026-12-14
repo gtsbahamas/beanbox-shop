@@ -16,7 +16,7 @@ The commit after that fixes all three, and Seatrial's re-scan comes back clean.
 
 <!-- fleet-readme-status -->
 <!-- fleet-readme-observed 1b3f5fda52ae0210b614c957b55c08e19815dabb2a59bb8e98829d5da6153386 -->
-verified 2026-12-13 12:15:00 CST against git 616fcaed65b9efc18c9a3ff65611a1ca3ca5f9cb; creds vault names.
+verified 2026-12-14 00:15:00 CST against git 22de86176cb7ea9451ef4ae3d99b0c7849cd9bfc; creds vault names.
 
 - Code: no source changes since the README was last edited (2026-12-13 CST).
 - Deployment: unverified; no successful production deployment was confirmed by this run.
