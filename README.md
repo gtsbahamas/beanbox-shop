@@ -16,9 +16,9 @@ The commit after that fixes all three, and Seatrial's re-scan comes back clean.
 
 <!-- fleet-readme-status -->
 <!-- fleet-readme-observed 1b3f5fda52ae0210b614c957b55c08e19815dabb2a59bb8e98829d5da6153386 -->
-verified 2027-01-01 00:15:00 CST against git 41b265581c89d4a0e57cc4375e358dae9a9f8569; creds vault names.
+verified 2027-01-01 12:15:00 CST against git b74407f687f70cd13fd1824ed35cae24fa7ddc4d; creds vault names.
 
-- Code: no source changes since the README was last edited (2026-12-31 CST).
+- Code: no source changes since the README was last edited (2027-01-01 CST).
 - Deployment: unverified; no successful production deployment was confirmed by this run.
 - Database activity: unverified; no live aggregate was confirmed.
 - Provider accounts: unverified; the creds vault holds no credentials named for this project.
